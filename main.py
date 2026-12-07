@@ -2,7 +2,7 @@ from pathlib import Path
 
 
 def main():
-    joke = "At the roundabout, take any exit — the groundskeeper is starting to count your laps."
+    joke = "At the roundabout, take any exit — the groundskeeper just put out a finish line."
     Path("/output/entry.txt").write_text(joke, encoding="utf-8")
 
 
